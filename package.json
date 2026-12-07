@@ -32,7 +32,7 @@
     "eslint-config-prettier": "^10.1.9",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "ts-node": "^10.9.2",
     "tsc-alias": "^1.9.12",
     "typescript": "^6.0.3",
@@ -40,7 +40,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@rdfjs/serializer-turtle": "^1.1.6",
+    "@rdfjs/serializer-turtle": "^1.1.7",
     "rdf-ext": "^2.6.0",
     "uuid": "^14.0.3",
     "winston": "^3.19.0"
